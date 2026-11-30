@@ -92,15 +92,15 @@ pyyescrypt==0.2.3
 apache-libcloud==3.9.1
 croniter==7.0.0
 distlib==0.4.4
-filelock==4.3.1
+filelock==4.3.2
 gitdb==4.0.12
 GitPython==3.2.1
-platformdirs==4.14.8
+platformdirs==4.14.9
 pyOpenSSL==26.4.0
-python-discovery==1.9.7
+python-discovery==1.9.8
 rpm-vercmp==0.1.2
 smmap==5.0.3
-virtualenv==21.15.13
+virtualenv==21.15.14
 vultr==1.0.1
 
 # Monitoring
@@ -122,5 +122,5 @@ mdurl==0.1.2
 annotated-doc==0.0.7
 markdown-it-py==4.3.0
 rich==15.0.0
-typer==0.29.2
+typer==0.29.3
 typer-slim==0.24.0
