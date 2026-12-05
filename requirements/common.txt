@@ -92,7 +92,7 @@ pyyescrypt==0.2.3
 apache-libcloud==3.9.1
 croniter==7.0.0
 distlib==0.4.4
-filelock==4.3.2
+filelock==4.3.3
 gitdb==4.0.12
 GitPython==3.2.1
 platformdirs==4.14.9
@@ -100,17 +100,17 @@ pyOpenSSL==26.5.1
 python-discovery==1.9.10
 rpm-vercmp==0.1.2
 smmap==5.0.3
-virtualenv==21.15.14
+virtualenv==21.16.0
 vultr==1.0.1
 
 # Monitoring
 googleapis-common-protos==1.76.0
-opentelemetry-api==1.46.0
-opentelemetry-exporter-otlp-proto-common==1.46.0
-opentelemetry-exporter-otlp-proto-http==1.46.0
+opentelemetry-api==1.46.1
+opentelemetry-exporter-otlp-proto-common==1.46.1
+opentelemetry-exporter-otlp-proto-http==1.46.1
 opentelemetry-exporter-prometheus==0.66b2
-opentelemetry-proto==1.46.0
-opentelemetry-sdk==1.46.0
+opentelemetry-proto==1.46.1
+opentelemetry-sdk==1.46.1
 opentelemetry-semantic-conventions==0.66b2
 prometheus_client==0.26.0
 protobuf==7.36.2
