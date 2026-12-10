@@ -31,8 +31,8 @@ orjson==3.13.0
 packaging==26.4
 portend==3.2.1
 psutil==7.2.2
-psycopg[c]==3.3.9
-psycopg-pool==3.3.3
+psycopg[c]==3.3.10
+psycopg-pool==3.3.4
 psycopg2==2.9.13
 pyasn1==0.6.5
 pyasn1-modules==0.4.2
@@ -75,7 +75,7 @@ annotated-types==0.8.0
 ipython-pygments-lexers==1.2.0
 propcache==0.5.4
 pydantic_core==2.50.5
-typeguard==4.6.1
+typeguard==4.7.0
 typing-inspection==0.4.5
 
 # API server
@@ -92,15 +92,15 @@ pyyescrypt==0.2.3
 apache-libcloud==3.9.1
 croniter==7.0.0
 distlib==0.4.4
-filelock==4.3.3
+filelock==4.4.2
 gitdb==4.0.12
 GitPython==3.2.1
-platformdirs==4.14.9
+platformdirs==4.14.10
 pyOpenSSL==26.5.1
-python-discovery==1.9.10
+python-discovery==1.9.11
 rpm-vercmp==0.1.2
 smmap==5.0.3
-virtualenv==21.16.0
+virtualenv==21.17.2
 vultr==1.0.1
 
 # Monitoring
@@ -113,7 +113,7 @@ opentelemetry-proto==1.46.1
 opentelemetry-sdk==1.46.1
 opentelemetry-semantic-conventions==0.66b2
 prometheus_client==0.26.0
-protobuf==7.36.2
+protobuf==7.37.0
 truststore==0.10.5
 xxhash==4.1.0
 shellingham==1.5.4
