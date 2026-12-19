@@ -10,7 +10,7 @@ decorator==5.3.2
 distro==1.9.0
 dnspython==2.9.2
 gssapi==1.12.0
-idna==3.21
+idna==3.22
 immutables==0.21
 importlib-metadata==10.2.0
 inflect==7.6.0
@@ -43,7 +43,7 @@ python-gnupg==0.5.7
 python-ldap==3.4.8
 python-logstash==0.4.8
 pytz==2026.6
-PyYAML==6.0.4
+PyYAML==6.0.5
 pyzmq==27.3.0
 requests==2.34.2
 setproctitle==1.3.8
@@ -52,11 +52,11 @@ tempora==5.13.0
 timelib==0.3.0
 tornado==6.6.2
 typing_extensions==4.16.0
-urllib3==2.8.0
+urllib3==2.8.1
 zc.lockfile==4.1
 
 # Ansible dependencies shared by all supported Python versions
-argcomplete==3.8.0
+argcomplete==3.9.1
 cffi==2.1.1
 cryptography==51.0.1
 pycparser==3.12
@@ -66,7 +66,7 @@ resolvelib==1.2.1
 aiosignal==1.4.0
 attrs==26.1.0
 frozenlist==1.8.0
-multidict==7.2.1
+multidict==7.3.0
 yarl==1.25.1
 zipp==4.1.2
 passlib==1.9.6
@@ -90,37 +90,37 @@ pyyescrypt==0.2.4
 
 # Additional Salt integrations
 apache-libcloud==3.9.1
-croniter==7.0.0
-distlib==0.4.4
-filelock==4.4.2
+croniter==8.0.0
+distlib==0.4.5
+filelock==4.7.0
 gitdb==4.0.12
 GitPython==3.2.1
-platformdirs==4.14.10
+platformdirs==4.16.0
 pyOpenSSL==26.5.1
-python-discovery==1.9.11
+python-discovery==1.9.15
 rpm-vercmp==0.1.2
 smmap==5.0.3
-virtualenv==21.17.2
+virtualenv==21.19.0
 vultr==1.0.1
 
 # Monitoring
 googleapis-common-protos==1.76.0
-opentelemetry-api==1.46.1
-opentelemetry-exporter-otlp-proto-common==1.46.1
-opentelemetry-exporter-otlp-proto-http==1.46.1
+opentelemetry-api==1.46.2
+opentelemetry-exporter-otlp-proto-common==1.46.2
+opentelemetry-exporter-otlp-proto-http==1.46.2
 opentelemetry-exporter-prometheus==0.66b2
-opentelemetry-proto==1.46.1
-opentelemetry-sdk==1.46.1
+opentelemetry-proto==1.46.2
+opentelemetry-sdk==1.46.2
 opentelemetry-semantic-conventions==0.66b2
-prometheus_client==0.26.0
-protobuf==7.37.0
+prometheus_client==0.27.0
+protobuf==7.37.1
 truststore==0.10.5
 xxhash==4.1.0
 shellingham==1.5.4
 Pygments==2.21.0
 mdurl==0.1.2
 annotated-doc==0.0.7
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
 rich==15.0.0
-typer==0.29.3
+typer==0.29.5
 typer-slim==0.24.0
