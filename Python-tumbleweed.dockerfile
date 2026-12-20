@@ -84,6 +84,7 @@ RUN zypper --non-interactive --gpg-auto-import-keys install --no-recommends shad
       openSUSE-release \
       util-linux \
       bash \
+      glibc-locale-base \
       coreutils \
       findutils \
       sed \
