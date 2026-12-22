@@ -42,7 +42,9 @@ The dependency sets are designed for a Salt master that uses:
 - PostgreSQL returners and event data;
 - Git-backed fileserver and pillar sources;
 - REST CherryPy, logging, and OpenTelemetry integrations;
-- Ansible execution modules.
+- Ansible execution modules, with the libraries that Ansible needs for Windows
+  hosts (WinRM, PSRP), network devices (paramiko, NETCONF), XML, `expect`,
+  bcrypt password hashes and HashiCorp Vault lookups.
 
 The image also installs the repository's Salt compatibility modules for NaCl,
 the Logstash engine, and the REST CherryPy application. The `isalt` profile
