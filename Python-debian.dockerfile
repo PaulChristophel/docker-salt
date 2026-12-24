@@ -1,4 +1,4 @@
-ARG UV_VERSION=0.13.5
+ARG UV_VERSION=0.14.0
 ARG PYTHON_RELEASE=3.11-slim
 ARG BASE_IMAGE=python:${PYTHON_RELEASE}
 FROM ghcr.io/astral-sh/uv:${UV_VERSION} AS uv-installer

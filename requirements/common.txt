@@ -31,7 +31,7 @@ orjson==3.13.0
 packaging==26.4
 portend==3.2.1
 psutil==7.2.2
-psycopg[c]==3.3.10
+psycopg[c]==3.3.11
 psycopg-pool==3.3.4
 psycopg2==2.9.13
 pyasn1==0.6.5
@@ -57,7 +57,7 @@ urllib3==2.8.1
 zc.lockfile==4.1
 
 # Ansible dependencies shared by all supported Python versions
-argcomplete==3.9.1
+argcomplete==3.9.3
 cffi==2.1.1
 cryptography==51.0.1
 pycparser==3.12
@@ -107,14 +107,14 @@ pyyescrypt==0.2.4
 
 # Additional Salt integrations
 apache-libcloud==3.9.1
-croniter==8.0.0
+croniter==8.0.1
 distlib==0.4.5
 filelock==4.7.0
 gitdb==4.0.12
 GitPython==3.2.1
 platformdirs==4.16.0
 pyOpenSSL==26.5.1
-python-discovery==1.9.15
+python-discovery==1.9.16
 rpm-vercmp==0.1.2
 smmap==5.0.3
 virtualenv==21.19.0
@@ -136,7 +136,7 @@ protobuf==7.37.1
 truststore==0.10.5
 xxhash==4.1.0
 shellingham==1.5.4
-Pygments==2.21.0
+Pygments==2.21.1
 mdurl==0.1.2
 annotated-doc==0.0.7
 markdown-it-py==4.4.0
